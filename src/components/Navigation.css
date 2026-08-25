@@ -1,0 +1,41 @@
+.main-navigation {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    line-height: 64px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.main-navigation .ant-menu-item {
+    color: rgba(255, 255, 255, 0.85);
+    border-bottom: 3px solid transparent;
+}
+
+.main-navigation .ant-menu-item a {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.main-navigation .ant-menu-item:hover {
+    color: white;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.5);
+}
+
+.main-navigation .ant-menu-item:hover a {
+    color: white;
+}
+
+.main-navigation .ant-menu-item-selected {
+    color: white;
+    background: rgba(255, 255, 255, 0.15);
+    border-bottom: 3px solid white;
+}
+
+.main-navigation .ant-menu-item-selected a {
+    color: white;
+}
+
+.main-navigation .anticon {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.main-navigation .ant-menu-item-selected .anticon {
+    color: white;
+}
