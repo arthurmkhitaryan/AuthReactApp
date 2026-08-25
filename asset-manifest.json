@@ -1,25 +1,25 @@
 {
   "files": {
-    "main.css": "/AuthReactApp/static/css/main.89631945.chunk.css",
-    "main.js": "/AuthReactApp/static/js/main.51914006.chunk.js",
-    "main.js.map": "/AuthReactApp/static/js/main.51914006.chunk.js.map",
-    "runtime-main.js": "/AuthReactApp/static/js/runtime-main.25a9a2b7.js",
-    "runtime-main.js.map": "/AuthReactApp/static/js/runtime-main.25a9a2b7.js.map",
+    "main.css": "/AuthReactApp/static/css/main.80d1f0e2.chunk.css",
+    "main.js": "/AuthReactApp/static/js/main.ccecb8d7.chunk.js",
+    "main.js.map": "/AuthReactApp/static/js/main.ccecb8d7.chunk.js.map",
+    "runtime-main.js": "/AuthReactApp/static/js/runtime-main.4038b18b.js",
+    "runtime-main.js.map": "/AuthReactApp/static/js/runtime-main.4038b18b.js.map",
     "static/css/2.34069fc8.chunk.css": "/AuthReactApp/static/css/2.34069fc8.chunk.css",
-    "static/js/2.d43068ef.chunk.js": "/AuthReactApp/static/js/2.d43068ef.chunk.js",
-    "static/js/2.d43068ef.chunk.js.map": "/AuthReactApp/static/js/2.d43068ef.chunk.js.map",
-    "static/js/3.f51bbe89.chunk.js": "/AuthReactApp/static/js/3.f51bbe89.chunk.js",
-    "static/js/3.f51bbe89.chunk.js.map": "/AuthReactApp/static/js/3.f51bbe89.chunk.js.map",
+    "static/js/2.4005ae1c.chunk.js": "/AuthReactApp/static/js/2.4005ae1c.chunk.js",
+    "static/js/2.4005ae1c.chunk.js.map": "/AuthReactApp/static/js/2.4005ae1c.chunk.js.map",
+    "static/js/3.1f544cfe.chunk.js": "/AuthReactApp/static/js/3.1f544cfe.chunk.js",
+    "static/js/3.1f544cfe.chunk.js.map": "/AuthReactApp/static/js/3.1f544cfe.chunk.js.map",
     "index.html": "/AuthReactApp/index.html",
     "static/css/2.34069fc8.chunk.css.map": "/AuthReactApp/static/css/2.34069fc8.chunk.css.map",
-    "static/css/main.89631945.chunk.css.map": "/AuthReactApp/static/css/main.89631945.chunk.css.map",
-    "static/js/2.d43068ef.chunk.js.LICENSE.txt": "/AuthReactApp/static/js/2.d43068ef.chunk.js.LICENSE.txt"
+    "static/css/main.80d1f0e2.chunk.css.map": "/AuthReactApp/static/css/main.80d1f0e2.chunk.css.map",
+    "static/js/2.4005ae1c.chunk.js.LICENSE.txt": "/AuthReactApp/static/js/2.4005ae1c.chunk.js.LICENSE.txt"
   },
   "entrypoints": [
-    "static/js/runtime-main.25a9a2b7.js",
+    "static/js/runtime-main.4038b18b.js",
     "static/css/2.34069fc8.chunk.css",
-    "static/js/2.d43068ef.chunk.js",
-    "static/css/main.89631945.chunk.css",
-    "static/js/main.51914006.chunk.js"
+    "static/js/2.4005ae1c.chunk.js",
+    "static/css/main.80d1f0e2.chunk.css",
+    "static/js/main.ccecb8d7.chunk.js"
   ]
 }
